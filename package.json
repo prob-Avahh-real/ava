@@ -10,8 +10,7 @@
     "sync": "npm run build && npx cap sync",
     "android": "npm run sync && cd android && node ../../tools/run-gradle-android.mjs assembleDebug",
     "cap:add:android": "npx cap add android",
-    "cap:add:ios": "npx cap add ios",
-    "test": "node --test test/*.test.js"
+    "cap:add:ios": "npx cap add ios"
   },
   "devDependencies": {
     "@capacitor/android": "^6.2.0",

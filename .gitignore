@@ -50,10 +50,3 @@ android/app/build/
 android/local.properties
 ios/App/Pods/
 ios/DerivedData/
-
-# Build, cache & secret exclusions
-.npm-cache/
-.build/
-android/build/
-android/.gradle/
-.venv/
